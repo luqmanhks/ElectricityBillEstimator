@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="github_url">https://github.com/luqmanhks/ElectricityBillEstimator</string>
+    <string name="copyright_2026_luqman_hakim_khairul_salleh_all_rights_reserved">Copyright © 2026 Luqman Hakim Khairul Salleh. All Rights Reserved.</string>
+</resources>
